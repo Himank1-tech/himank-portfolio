@@ -4,15 +4,7 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/resume.pdf",
-      "destination": "/resume.pdf"
-    },
-    {
-      "source": "/interview-guide",
-      "destination": "/interview-guide.html"
-    },
-    {
-      "source": "/(.*)",
+      "source": "/((?!.*\\.[\\w]+$).*)",
       "destination": "/index.html"
     }
   ]
