@@ -1,5 +1,19 @@
 {
   "framework": "vite",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/resume.pdf",
+      "destination": "/resume.pdf"
+    },
+    {
+      "source": "/interview-guide",
+      "destination": "/interview-guide.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
 }
